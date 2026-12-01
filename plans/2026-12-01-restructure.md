@@ -1,12 +1,12 @@
 # Restructure plan: Ulus's public repo
 
-Date: 2026-12-01. Status: agreed direction, decisions in progress. v1 was reviewed by a fresh reader. This version folds in that review, Who's notes, and the writing-regulation PDF draft dated 17.10.2025.
+Date: 2026-12-01. Status: agreed direction, decisions in progress. v1 was reviewed by a fresh reader. This version folds in that review, Who's notes, and ideas from an earlier writing-regulation draft (17.10.2025).
 
 ## What the repo is for
 
 It shows everything about Ulus to anyone: the rules, the colors, the things we wrote, and who does what. Ulus should be open and visible, so people can see what we're working on and how we decide.
 
-- It moves to a new Ulus-wide GitHub organization. The name is not picked yet. Candidates: `ulus-org/ulus`, `ulusorg/ulus`, `UlusTech/ulus`, `UlusTech/ulus-org`. `ulus` itself is taken on GitHub by an unrelated account, while `ulus-org` and `ulusorg` were free on 2026-12-01. GitHub redirects old links after a rename or transfer.
+- It moves to a new Ulus-wide GitHub organization. The name is not picked yet. Candidates: `ulus-org/ulus`, `ulusorg/ulus`, `UlusTech/ulus`, `UlusTech/ulus-org`. `ulus` itself is taken on GitHub by an unrelated account, Who has since created both `ulus-org` and `ulusorg`. GitHub redirects old links after a rename or transfer.
 - Git and Markdown are the master copy. The website (ulus.me) and PDFs are generated from it. The README currently says the opposite ("only one unit's project; the website is authoritative"), so it gets rewritten.
 
 ## What exists today
@@ -17,7 +17,7 @@ It shows everything about Ulus to anyone: the rules, the colors, the things we w
   - REST API, which has headings only
   - `birimler-ve-projeler.md`
   - `sunucu-güvenliği.md` and `environment-degiskenleri.md`, one line each
-- **The writing regulation exists as a PDF, not in the repo.** It was written in Google Docs on 17.10.2025. The repo copy is a title only.
+- **An older writing-regulation draft exists as a PDF, outside the repo.** It was written in Google Docs on 17.10.2025 and never finished. The repo copy is a title only.
 - **Twelve empty root files** (GOVERNANCE, MANIFESTO, SECURITY, …) and a joke FAQ.
 - **Never committed, so not public yet.**
   - `forbiden-coms-and-orgs.md`. It contains profanity and calls a named company a possible scam.
@@ -26,21 +26,20 @@ It shows everything about Ulus to anyone: the rules, the colors, the things we w
 - **Links to files that don't exist:** `şeffaflık-ve-berraklık.md`, CHANGELOG, CONTRIBUTING, PERFORMANCE, LICENSE.
 - **Nothing outside links to this repo yet.** Moving files now is cheap; later it won't be.
 
-## What the PDF already decided
+## What we wrote before (history)
 
-These are ÜYK-level rules already written down, and the plan follows them:
+In October 2025 we drafted a writing regulation in Google Docs (the PDF dated 17.10.2025). It was never finished, and a lot has changed since. It is a record of how we thought then, not a set of rules this plan has to follow. The ideas below are worth weighing again, and each one is kept, changed or dropped when the founding set is written.
 
-- Anyone can write a regulation. Only ÜYK members can propose one for publication or change.
-- ÜYK discusses a proposal in a meeting that every member must attend. It then publishes or rejects it. This applies to unit regulations too.
-- Regulations carry no author. They belong to Ulus collectively and must not contain personal opinion.
-- Every member watches that regulations are followed. The **İstatistik, Araştırma ve Denetim Kurulu** audits them.
-- Each regulation has these sections:
-  - **Giriş** (required): a plain summary and the regulation's goals
+- **Who writes and who approves.** Anyone could write a regulation, but only ÜYK members could propose one. ÜYK decided in a meeting that every member had to attend, and that covered unit regulations too.
+- **No author.** Regulations belonged to Ulus collectively and were to carry no personal opinion.
+- **Oversight.** Every member was meant to watch that regulations were followed, and a board called the İstatistik, Araştırma ve Denetim Kurulu audited them.
+- **Sections.** Every regulation had:
+  - **Giriş**: a plain summary and the regulation's goals
   - **İçerik**: a table of contents
   - topic sections
-  - **Kavramlar ve Konseptler** (optional): terms explained
-  - **Kaynaklar** (optional): sources
-- **One conflict.** The PDF requires Google Docs with Times New Roman on A4 pages, while `proje-bilgisi-mimarisi` requires Markdown in Git. Proposal: Markdown is the master, and a script exports PDFs in the PDF's visual style. The look stays the same, with one copy instead of two. The writing regulation needs this change, and ÜYK has to approve it.
+  - **Kavramlar ve Konseptler**: terms explained, optional
+  - **Kaynaklar**: sources, optional
+- **Format.** It was written in Google Docs, in Times New Roman, on A4 pages. That conflicts with `proje-bilgisi-mimarisi`, which requires Markdown in Git, and this plan proposes Markdown as the master copy.
 
 ## Proposed layout
 
@@ -50,7 +49,7 @@ Organized by **who owns it**. A unit's colors are decided by that unit's regulat
 /                            Ulus as a whole
 ├─ README.md, README.en.md   what Ulus is, how to find things
 ├─ MANIFESTO.md              values
-├─ GOVERNANCE.md             ÜYK, the audit board, units, how decisions are made
+├─ GOVERNANCE.md             ÜYK, any other boards, units, how decisions are made
 ├─ CODE_OF_CONDUCT.md
 ├─ CONTRIBUTING.md           how anyone drafts or suggests a change
 ├─ SECURITY.md               how to report a security problem
@@ -87,7 +86,7 @@ The official record lives in the repo, not in GitHub's database.
 
 1. Anyone writes or edits a draft on a branch.
 2. A ÜYK member proposes it.
-3. ÜYK decides in a full meeting.
+3. ÜYK decides, under the meeting rules GOVERNANCE sets.
 4. The decision is written to `kararlar/` with the date and outcome, and the change is merged with a reference to that decision.
 
 A version tag at each effective date gives a citable snapshot.
@@ -112,10 +111,10 @@ A licence can't be taken back once something is published under it, so ÜYK deci
 | ~~Is Ulus registered?~~ **Decided:** not registered yet. | The regulations are Ulus's highest rules for now. GOVERNANCE notes that a future statute (tüzük) would outrank them. |
 | Who sits on ÜYK, and do they use Git? | Needed before Phase 1. If some don't use Git, a member commits decisions for them. |
 | Where the repo lives. **Leaning:** a new Ulus-wide org, e.g. `ulus-org` or `ulusorg`, with the repo named `ulus`. | Who picks the name. Ulus-wide material isn't filed under Tech, and moving is cheapest now, together with the rename. |
-| Markdown master + PDF export, instead of Google Docs | Yes. One copy, versioned, publishable. Needs ÜYK, since it changes the PDF's rule. |
-| ÜYK's full-attendance rule | Replace it with a quorum (e.g. a majority present), so one absence can't block every decision. |
+| Markdown master + PDF export, instead of Google Docs | Yes. One copy, versioned, publishable. Needs ÜYK. |
+| How ÜYK decides | A quorum (e.g. a majority present) rather than the 2025 draft's "everyone attends", so one absence can't block every decision. |
 | ~~Which copy of the colors is the master~~ **Decided:** the regulation always wins. | No unit's colors are decided yet. Each unit's regulation will state its colors, and the design files follow it. The July Tailwind palette does not become canonical. |
-| Regulation font: Times New Roman (PDF) or an open font | An open font. `ulus-design-system` already requires open-licence (OFL) fonts, and Times New Roman is proprietary. |
+| Regulation font: Times New Roman (2025 draft) or an open font | An open font. `ulus-design-system` already requires open-licence (OFL) fonts, and Times New Roman is proprietary. |
 | Licence for the repo's text and scripts | ÜYK decides. Until then the repo ships with no licence file. |
 | Filenames: ASCII (`seffaflik.md`) or Turkish (`şeffaflık.md`) | ASCII. Titles inside stay Turkish. URLs stay clean. |
 | ~~The forbidden-companies list~~ **Parked** by Who. | It stays uncommitted and out of the public repo. It isn't part of any phase for now. |
@@ -130,21 +129,21 @@ A licence can't be taken back once something is published under it, so ÜYK deci
    - Drop the joke FAQ, the stray `outputs/nvim`, the hello-world `index.ts` and the Deno leftovers.
    - Keep Bun, since the Phase 5 scripts need it. Rewrite the project `CLAUDE.md` for this repo.
    - Delete the empty files that aren't in the new layout: `AGENTS.md`, `ulus-office.md` (ask Who where the music link goes) and `deployment.md`. The empty root files that are in the layout stay as placeholders.
-4. Who creates the org on github.com. Then the repo is transferred and renamed. Create the new layout and move the drafts in as `taslak`, each with its number. `UlusVideoIntro.png` goes into `kimlik/`. Haber goes under Medya, as upstream's registry already shows, after confirming with Medya.
+4. Who picks which org hosts the repo. `ulus-org` and `ulusorg` both exist now, owned personally by Who until Ulus is registered. Then the repo is transferred and renamed. Create the new layout and move the drafts in as `taslak`, each with its number. `UlusVideoIntro.png` goes into `kimlik/`. Haber goes under Medya, as upstream's registry already shows, after confirming with Medya.
 5. Rewrite the README and add CONTRIBUTING. Where the README says Git is the master copy, mark it as a proposal awaiting ÜYK. No LICENSE yet.
 
 ### Phase 1: Founding set (ÜYK, approved together)
 
 These depend on each other, since the process needs GOVERNANCE to say who ÜYK is. So they go to ÜYK as one package.
 
-1. **Yönetmelik Yazım Yönetmeliği.** The PDF moved into Markdown, plus:
+1. **Yönetmelik Yazım Yönetmeliği.** Written fresh for today, taking what still holds from the 2025 draft, plus:
    - the Markdown change
    - numbering and articles
    - the info block
    - the normative words, both positive and negative: *zorunludur / yasaktır / önerilir / önerilmez / isteğe bağlıdır*
 2. **GOVERNANCE.**
    - ÜYK: members and the meeting rule (quorum)
-   - İstatistik, Araştırma ve Denetim Kurulu
+   - any other boards, such as an audit board like the 2025 draft's İstatistik, Araştırma ve Denetim Kurulu, if Ulus still wants one
    - what a birim and a sub-unit are, and how one is founded or closed
    - what semi-independent means in practice
    - membership
@@ -184,7 +183,7 @@ These depend on each other, since the process needs GOVERNANCE to say who ÜYK i
 ### Phase 5: Tools and publishing (Tech)
 
 1. A checker that runs on every change. It finds broken links, missing info blocks and unlisted files.
-2. PDF export in the writing regulation's style.
+2. PDF export in the style the writing regulation sets.
 3. Rendering on ulus.me from this repo.
 4. Default CONTRIBUTING / SECURITY / CODE_OF_CONDUCT for all UlusTech repos, published via the org's `.github` repo.
 
